@@ -115,6 +115,7 @@ The goal is to help every Rails developer to build an awesome Rails product/serv
 * [Paperclip](https://github.com/thoughtbot/paperclip) - Easy file attachment management for ActiveRecord.
 * [Dragonfly](http://markevans.github.io/dragonfly) - Dragonfly is for on-the-fly file processing - suitable for images or other attachments
 * [shrine](https://github.com/janko-m/shrine) -File Attachment toolkit for Ruby applications  
+* [rails_image_annotation](https://github.com/founden-bot/rails_image_annotation) - Client-side image annotation, numbered steps, and irreversible PII redaction editor for Rails 8 Active Storage.
 
 ## Searching
 * [ransack](https://github.com/activerecord-hackery/ransack) - Ransack enables the creation of both simple and advanced search forms for your Ruby on Rails application.
